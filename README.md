@@ -2,6 +2,13 @@
 
 An end-to-end Machine Learning project for visualizing historical COVID-19 trends and forecasting short-term global confirmed cases using multiple regression models.
 
+## Screenshots
+
+![Global dashboard — KPIs and cumulative trend (JHU CSSE historical data)](screenshots/01-global-dashboard.png)
+![Daily new cases with 7-day moving average](screenshots/02-trends-charts.png)
+![Model comparison — TimeSeriesSplit CV metrics](screenshots/03-model-comparison.png)
+![14-day forecast with 95% confidence interval (model output, educational)](screenshots/04-14-day-forecast.png)
+
 ## Project goals
 
 - Build a reproducible COVID-19 data pipeline.
